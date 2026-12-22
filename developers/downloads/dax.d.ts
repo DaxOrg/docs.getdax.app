@@ -50,7 +50,7 @@ declare const dax: {
     generateImage(options: { prompt: string; model?: string; images?: DaxImage[]; aspectRatio?: 'auto' | '1:1' | '16:9' | '9:16' | '4:3' | '3:4' | '4:5' | '5:4'; background?: 'auto' | 'transparent' | 'opaque' }): Promise<{ image: DaxImage; model: string; cost: number | null }>;
   };
   files: { pickImage(): Promise<DaxImage>; saveImage(image: DaxImage): Promise<void> };
-  /** JSON-serializable data, isolated by accelerator ID. Local to this Mac. */
+  /** JSON-serializable data, isolated by accelerator ID. Local to this computer. */
   storage: { get<T = unknown>(key: string): Promise<T | null>; set(key: string, value: unknown): Promise<void> };
   upload: { image(image: DaxImage): Promise<string> };
 };

@@ -1,0 +1,55 @@
+---
+title: "Keyboard shortcuts (Windows)"
+description: "Shortcuts for Dax on Windows — Ctrl+Alt equivalents of the macOS ⌃⌥ chords."
+icon: "keyboard"
+---
+
+{/* DRAFT — Windows preview. This page describes pre-release software.
+    Do not add to docs.json until the Windows release (Spring 2027).
+    .mintignore excludes drafts/ and *.draft.mdx from the build.
+    Sources: src/Dax.Core/Hotkey.cs, src/Dax/UI/DesktopModel.cs,
+             Distribution/README.txt, src/Dax/UIAssets/app.js */}
+
+<Warning>
+  **Preview build.** Dax for Windows is in an early preview. This page
+  describes shortcuts in the preview and is not shown in the live docs.
+</Warning>
+
+On Windows, Dax's global shortcuts use **Ctrl+Alt** where macOS uses
+**⌃⌥** (Control+Option). Every Accelerator shortcut is rebindable in
+**Settings → Shortcuts**.
+
+<Note>
+  If Ctrl+Alt conflicts with AltGr on your keyboard, open **Settings →
+  Shortcuts** and choose different modifier keys.
+</Note>
+
+## Accelerators
+
+The Windows preview includes these Accelerators.
+
+| Accelerator | Default shortcut | One-liner |
+| --- | --- | --- |
+| Main Window | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>.</kbd> | Coding agents side by side, locally or on a server |
+| Frequent CLIs | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Enter</kbd> | Type your go-to commands into the focused app |
+| Prompt Snippets | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>J</kbd> | Saved prompts you can search and paste |
+| Markdown Viewer | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>]</kbd> | Open, read, and edit Markdown files with live rendering |
+| File Drawer | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>D</kbd> | Keep files on hand at the edge of your screen |
+| Launcher | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Space</kbd> | Open the Accelerator launcher |
+
+## Main Window shortcuts
+
+| Action | Shortcut |
+| --- | --- |
+| New tab | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd> |
+| Add panel | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd> |
+| Settings | TODO — open from the notification area icon |
+
+## Notes
+
+- **Ctrl+Alt ≠ ⌃⌥ for every key.** On some keys, Ctrl+Alt acts as AltGr and
+  produces a character instead of a shortcut. If a default shortcut does not
+  fire, rebind it in **Settings → Shortcuts** to a combination that works on
+  your keyboard layout.
+- **Win key modifier** is available when rebinding shortcuts (shown as `Win+`
+  in the shortcut display).
