@@ -1,0 +1,96 @@
+---
+title: "Quickstart (Windows)"
+description: "Download Dax for Windows, set it up, and open your first Accelerator."
+icon: "rocket"
+---
+
+{/* DRAFT — Windows preview. This page describes pre-release software.
+    Do not add to docs.json until the Windows release (Spring 2027).
+    .mintignore excludes drafts/ and *.draft.mdx from the build. */}
+
+<Warning>
+  **Preview build.** Dax for Windows is in an early preview. It is not yet
+  publicly available. This page describes the preview and is not shown in the
+  live docs.
+</Warning>
+
+Dax runs from your notification area and stays out of the way until you press a
+shortcut. This guide walks you through installing the preview and reaching your
+first Accelerator.
+
+## What you need
+
+- Windows 11 (x64)
+- [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) (required for the terminal and Markdown panels)
+
+## Step 1: Download and install
+
+<Steps>
+  <Step title="Download the ZIP">
+    Download the latest preview release from
+    [github.com/DaxOrg/public.windows.getdax.app/releases](https://github.com/DaxOrg/public.windows.getdax.app/releases).
+    The build is distributed as an unsigned portable ZIP.
+  </Step>
+  <Step title="Verify the download">
+    Check the SHA-256 hash of the ZIP against `SHA256SUMS.txt` included in the
+    release. Do not disable Windows security protections.
+  </Step>
+  <Step title="Extract to a permanent folder">
+    Extract the entire ZIP to a folder you will keep. Do not run `Dax.exe` from inside a zip viewer.
+    Keep all the accompanying runtime files and license notices with the app.
+  </Step>
+  <Step title="Run Dax.exe">
+    Double-click `Dax.exe`. The preview is unsigned, so Windows may show a
+    warning. Check the download against its checksum before you go on.
+    {/* TODO: rewrite once the installer is signed. */}
+
+    <Tip>
+      Dax appears in the notification area (system tray) in the taskbar.
+      That's home base.
+    </Tip>
+  </Step>
+</Steps>
+
+## Step 2: Try your first Accelerator
+
+<Steps>
+  <Step title="Open the launcher">
+    Press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Space</kbd> from anywhere.
+    The Accelerator launcher appears.
+  </Step>
+  <Step title="Choose an Accelerator">
+    Click a tile or press <kbd>1</kbd>–<kbd>5</kbd> for the first five. The
+    preview includes **Frequent CLIs**, **Prompt Snippets**, **File Drawer**,
+    **Markdown Viewer**, and the **Main Window**.
+  </Step>
+</Steps>
+
+## Closing and quitting
+
+Closing the main window keeps Dax running in the notification area. To fully
+quit, open **Settings → Quit Dax** from the notification area icon.
+
+Saved data is kept in `%LOCALAPPDATA%\Dax\WindowsPreview`.
+
+## What's in this preview
+
+The `0.1.0-preview.2` build includes:
+
+- **Main window** — persistent coding-agent terminals side by side
+- **Frequent CLIs** — your most-used commands, one shortcut away
+- **Prompt Snippets** — saved prompts you can search and paste
+- **File Drawer** — files on hand at the edge of your screen
+- **Markdown Viewer** — open and read Markdown with live rendering
+
+AI features, cloud uploads, and the other Accelerators are not in this preview.
+
+## What to explore next
+
+<CardGroup cols={2}>
+  <Card title="Keyboard shortcuts" icon="keyboard" href="/shortcuts">
+    Every shortcut in Dax — see the Windows tab for Ctrl+Alt equivalents.
+  </Card>
+  <Card title="How Dax works" icon="circle-info" href="/how-dax-works">
+    Your account, plans and credits, offline behavior, and privacy.
+  </Card>
+</CardGroup>
