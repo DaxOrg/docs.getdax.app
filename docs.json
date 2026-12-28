@@ -36,7 +36,11 @@
             "group": "Dax",
             "pages": [
               "main-window",
-              "companion"
+              "companion",
+              "cards",
+              "skills",
+              "share-live",
+              "game-studio"
             ]
           },
           {
